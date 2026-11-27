@@ -1,0 +1,6 @@
+{
+  "name": "NABHANTARA",
+  "description": "Urban Air Quality Intelligence Platform — See the Air. Understand the Impact. Breathe Better. GenAI-powered assistant helping families and communities navigate winter smog and urban air pollution.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
